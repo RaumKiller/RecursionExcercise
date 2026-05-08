@@ -1,0 +1,32 @@
+Recursion Exercise
+"Hard work beats talent when talent fails to work hard" -Kevin Durant
+For each exercise, develop and run both iterative and recursive versions 10,000,000 times, recording the execution time using the timeit function. Observe which version performs faster. Then, for each function, determine T(n), representing the number of steps required, and analyze its Big-O, Big-Omega, and Big-Theta complexities. Finally, compare the measured execution time with your asymptotic analysis and explain whether they align.
+
+Although the code is written in Java, YOUR PROGRAM MUST BE IN PYTHON. You must use a Jupyter notebook.
+1. Rewrite the method myUnsolvedMystery recursively:
+public class UnsolvedMystery {
+    public static int myUnsolvedMystery(int z) {
+        int x = 0;
+        for (int i = z; i > 0; i--) {
+            x += i;
+        }
+        return x;
+    }
+
+    public static void main(String[] args) {
+        System.out.println("myUnsolvedMystery(6)=" + myUnsolvedMystery(6));
+    }
+
+}
+Show the output of the program.
+Be sure to follow the initial instructions regarding timing measurements and asymptotic analysis.
+
+
+
+2. Develop a program that uses a recursive method to sum the positions where a specific value appears in an array. Hardcode the following array in your program: int[] a = {3, 9, 7, 3, 8, 3};
+Call your recursive method to sum the positions where the number 3 occurs in the array.
+The output of your program should be 8, since the number 3 is found at positions 0, 3, and 5 of the array (with positions starting at zero).
+Similarly, be sure to follow the initial instructions regarding timing measurements and asymptotic analysis.
+
+
+Each point is worth 2.5.
